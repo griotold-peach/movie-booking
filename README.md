@@ -20,10 +20,24 @@ movie-booking/
 ## 🤖 Claude Code 활용 계획
 
 ### Skills (재사용 가능한 개발 작업)
-- [ ] NestJS CRUD 모듈 생성기
-- [ ] Prisma 스키마 → DTO 변환기
-- [ ] API 문서(Swagger) 자동 생성
-- [ ] 환경 변수 설정 템플릿 생성
+
+**Backend 관련:**
+- [ ] NestJS CRUD 모듈 생성기 (Controller, Service, Module 자동 생성)
+- [ ] API 문서(Swagger) 자동 생성 및 데코레이터 추가
+
+**Database 관련:**
+- [ ] Prisma 스키마 → DTO 변환기 (스키마 기반 DTO 자동 생성)
+
+**Frontend 관련:**
+- [ ] Next.js 페이지 + 컴포넌트 boilerplate 생성기
+- [ ] API 타입 기반 React Query hooks 자동 생성
+- [ ] TailwindCSS 컴포넌트 스타일링 템플릿
+
+**Testing 관련:**
+- [ ] 테스트 코드 스캐폴딩 (Unit/E2E 테스트 뼈대 생성)
+
+**공통:**
+- [ ] 환경 변수 설정 템플릿 생성 (.env.example)
 
 ### Hooks (이벤트 기반 자동화)
 - [ ] 커밋 전 → Lint + Prettier 자동 실행
