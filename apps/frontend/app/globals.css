@@ -1,26 +1,76 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Righteous&display=swap');
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-primary: #1E1B4B;
+  --color-secondary: #312E81;
+  --color-cta: #CA8A04;
+  --color-cta-hover: #A16207;
+  --color-bg: #0F0F23;
+  --color-bg-card: #1a1a3e;
+  --color-bg-card-hover: #232350;
+  --color-text: #F8FAFC;
+  --color-text-muted: #94A3B8;
+  --color-border: #2D2B6B;
+  --color-success: #22C55E;
+  --color-danger: #EF4444;
+  --color-seat-available: #312E81;
+  --color-seat-selected: #CA8A04;
+  --color-seat-taken: #374151;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-cta: var(--color-cta);
+  --color-cta-hover: var(--color-cta-hover);
+  --color-bg: var(--color-bg);
+  --color-bg-card: var(--color-bg-card);
+  --color-bg-card-hover: var(--color-bg-card-hover);
+  --color-text: var(--color-text);
+  --color-text-muted: var(--color-text-muted);
+  --color-border: var(--color-border);
+  --color-success: var(--color-success);
+  --color-danger: var(--color-danger);
+  --font-heading: 'Righteous', cursive;
+  --font-body: 'Poppins', sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-secondary);
+  border-radius: 3px;
+}
+
+/* Glow effect utility */
+.text-glow {
+  text-shadow: 0 0 10px rgba(202, 138, 4, 0.5);
+}
+
+.card-glow {
+  box-shadow: 0 0 20px rgba(30, 27, 75, 0.4);
+}
+
+/* Ticket tear effect */
+.ticket-tear {
+  background-image: radial-gradient(circle, var(--color-bg) 6px, transparent 6px);
+  background-size: 20px 20px;
 }
